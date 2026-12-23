@@ -107,6 +107,10 @@ tools/render_pdf.py  Pre-render local (plan B)
 }
 ```
 
+## Apoya este proyecto
+
+☕ Si este proyecto te sirve, puedes apoyarlo: [cómprame un café](https://buymeacoffee.com/ellaguno).
+
 ## Licencias
 
 - Código propio: MIT.
